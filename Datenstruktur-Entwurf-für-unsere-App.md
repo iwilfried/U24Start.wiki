@@ -159,3 +159,6 @@ Komplexität bei Abfragen:
 Wenn du spezifische Fragen oder Antworten abfragen möchtest, musst du das gesamte Array laden und dann filtern, was ineffizient sein kann.
 Fazit
 Die Entscheidung zwischen einem einzigen Dokument mit einem Array oder mehreren Dokumenten hängt von den spezifischen Anforderungen deiner Anwendung ab. Wenn du eine überschaubare Anzahl von Fragen hast und die Vorteile der Einfachheit und Atomarität nutzen möchtest, kann ein einzelnes Dokument sinnvoll sein. Bei größeren Datenmengen oder häufigen Aktualisierungen sind mehrere Dokumente möglicherweise die bessere Wahl.
+
+![image](https://github.com/user-attachments/assets/fba7b310-c941-4374-8849-840cb78d0068)
+
