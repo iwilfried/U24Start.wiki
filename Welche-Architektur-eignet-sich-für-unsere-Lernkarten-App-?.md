@@ -8,3 +8,5 @@ Leichtgewichtig: Gut geeignet für eine **PWA (Progressive Web App)**, die einfa
 Einfaches Deployment: Firebase Hosting ermöglicht schnelles Deployment und einfache Updates.
 **Nachteile:**
 Begrenzte Kontrolle: Weniger Kontrolle über die Infrastruktur im Vergleich zu einer vollständig selbst gehosteten Lösung.
+
+![image](https://github.com/user-attachments/assets/a9b32a11-8efa-4ce7-8136-667c53a5b48b)
