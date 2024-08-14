@@ -121,6 +121,9 @@ Beispiel
   }
 }
 ```
+
+![image](https://github.com/user-attachments/assets/bcb7184c-d578-4558-a8ed-de01aa1d11bb)
+
 **Hinweise**
 Jedes Element im Array fragen ist ein Objekt, das eine Frage und die entsprechende Antwort enthält.
 Du kannst beliebig viele Fragen und Antworten in diesem Array hinzufügen.
