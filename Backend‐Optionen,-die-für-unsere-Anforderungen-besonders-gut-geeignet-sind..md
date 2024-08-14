@@ -11,6 +11,9 @@ Echtzeit-Synchronisation: Änderungen werden sofort auf allen verbundenen Gerät
 **Kostenlos:** Der Spark-Plan bietet ein großzügiges kostenloses Kontingent, das für kleinere Apps ausreichend ist.
 Implementierung: Die App greift über eine Webanwendung direkt auf Firestore zu.
 
+**Firebase Firestore** ist wahrscheinlich **die beste Wahl für unser Projekt**. Es bietet eine nahtlose Nutzererfahrung, Echtzeit-Synchronisation und keine Notwendigkeit für Benutzer, irgendetwas zu installieren. Die App kann direkt im Browser gestartet werden, und Firebase kümmert sich um die gesamte Backend-Infrastruktur.
+
+
 ## Supabase
 
 Beschreibung: Supabase ist eine Open-Source-Alternative zu Firebase, die eine PostgreSQL-basierte Datenbank mit Echtzeit-Funktionen und einfacher Integration bietet.
@@ -28,7 +31,7 @@ Einfacher Einstieg: Benutzer benötigen lediglich einen Webbrowser, um die App z
 Kostenlos: Google Sheets und Apps Script sind kostenlos und bieten ausreichend Funktionalität für einfache Anwendungen.
 Implementierung: Daten werden in Google Sheets gespeichert, und die Web-App wird über Apps Script bereitgestellt.
 
-**Firebase Firestore** ist wahrscheinlich **die beste Wahl für unser Projekt**. Es bietet eine nahtlose Nutzererfahrung, Echtzeit-Synchronisation und keine Notwendigkeit für Benutzer, irgendetwas zu installieren. Die App kann direkt im Browser gestartet werden, und Firebase kümmert sich um die gesamte Backend-Infrastruktur.
+
 
 
 
