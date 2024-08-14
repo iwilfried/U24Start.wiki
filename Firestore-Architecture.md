@@ -1,0 +1,2 @@
+Firestore ist eine flexible, skalierbare und serverlose NoSQL-Datenbank, die für die Entwicklung moderner Web- und mobiler Anwendungen optimiert ist. Seine Architektur bietet Entwicklern eine leistungsfähige, globale Infrastruktur mit Echtzeit-Synchronisation, automatischer Skalierung und umfassenden Sicherheitsfunktionen. Firestore ist besonders geeignet für Anwendungen, die eine hohe Verfügbarkeit, geringe Latenz und nahtlose Integration mit anderen Diensten benötigen.
+
