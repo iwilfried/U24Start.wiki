@@ -68,6 +68,7 @@ Document: flashcards
 |-- Field: category (String)
 |      "DSGVO / GDPR"
 
+
 Erklärung:
 Dokument mit einer Map "cards":
 
