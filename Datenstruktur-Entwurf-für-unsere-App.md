@@ -73,7 +73,7 @@ Document: flashcards
 
 **Erklärung:**
 Dokument mit einer Map "cards":
-```
+
 "title": Ein einfaches Feld, das den Titel des Sets beschreibt.
 "category": Ein weiteres Feld, das die Kategorie angibt.
 "cards": Ein Array von Maps, wobei jede Map eine Frage-Antwort-Karte enthält.
@@ -93,6 +93,9 @@ Die Verwendung von Arrays und Maps innerhalb eines Dokuments ist eine flexible M
 
 
 Um alle Fragen und Antworten in einem einzigen Dokument als Array von Objekten (Maps) in Firestore zu speichern, kannst du die folgende Struktur verwenden:
+
+![image](https://github.com/user-attachments/assets/c98486c7-0ea9-4101-bee1-c99e75844e73)
+
 
 Datenstruktur
 Collection: lernkarte
