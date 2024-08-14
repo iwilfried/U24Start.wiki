@@ -162,3 +162,16 @@ Die Entscheidung zwischen einem einzigen Dokument mit einem Array oder mehreren 
 
 ![image](https://github.com/user-attachments/assets/fba7b310-c941-4374-8849-840cb78d0068)
 
+![image](https://github.com/user-attachments/assets/d68b0642-db2b-486a-ad3e-fda015600631)
+
+Beschreibung des Diagramms
+```
+Klasse: LernkartenCollection
+Repräsentiert die Sammlung in Firestore.
+Klasse: Lernkarte
+Attribute:
+frage: String – Die Frage der Lernkarte.
+antwort: String – Die Antwort zur Frage.
+```
+In diesem Diagramm wird dargestellt, dass die Sammlung LernkartenCollection mehrere Dokumente vom Typ Lernkarte enthält, wobei jedes Dokument eine eigene Frage und Antwort hat.
+
