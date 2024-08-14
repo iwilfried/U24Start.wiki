@@ -1,6 +1,6 @@
 _Wenn der Benutzer nichts installieren soll und die App direkt im Browser oder auf dem Mobilgerät ohne zusätzliche Schritte nutzbar sein muss, gibt es einige Backend-Optionen, die besonders gut geeignet sind. Diese Lösungen bieten ein **vollständig serverloses Backend** und erfordern nur, dass der Benutzer die App aufruft, ohne dass er zusätzliche Software oder Apps installieren muss._
 
-Beste Lösungen für eine serverlose, sofort nutzbare Flashcard-App:
+**Beste Lösungen für eine serverlose, sofort nutzbare Flashcard-App:**
 
 ## Firebase Firestore (Spark Plan)
 
@@ -31,8 +31,9 @@ Einfacher Einstieg: Benutzer benötigen lediglich einen Webbrowser, um die App z
 Kostenlos: Google Sheets und Apps Script sind kostenlos und bieten ausreichend Funktionalität für einfache Anwendungen.
 Implementierung: Daten werden in Google Sheets gespeichert, und die Web-App wird über Apps Script bereitgestellt.
 
+***
 
-
+Eine **Cloudlösung** bietet viele Vorteile, insbesondere für Schulen mit begrenztem Budget und IT-Ressourcen, da sie kostengünstig, flexibel und einfach zu verwalten ist. Die Nachteile liegen vor allem in der Abhängigkeit vom Internet und den Bedenken bezüglich Datenschutz und Kontrolle über die Daten. In vielen Fällen überwiegen jedoch die Vorteile, besonders wenn die Anwendung auf mobile Nutzung und einfache Skalierbarkeit ausgelegt ist.
 
 
 
