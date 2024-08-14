@@ -27,16 +27,8 @@ Keine Installation: Nutzer können direkt über den Browser zugreifen, alles lä
 Einfacher Einstieg: Benutzer benötigen lediglich einen Webbrowser, um die App zu verwenden.
 Kostenlos: Google Sheets und Apps Script sind kostenlos und bieten ausreichend Funktionalität für einfache Anwendungen.
 Implementierung: Daten werden in Google Sheets gespeichert, und die Web-App wird über Apps Script bereitgestellt.
-Backendless
 
-Beschreibung: Backendless bietet eine visuelle und codeless Backend-Entwicklungsplattform, die eine schnelle Erstellung von Web-Apps ermöglicht.
-Warum es passt:
-Keine Installation: Komplett serverlos und über den Webbrowser zugänglich.
-Einfache Integration: Backendless bietet Werkzeuge zur einfachen Datenverwaltung und Authentifizierung.
-Kostenlos: Der kostenlose Plan bietet genug für einfache Anwendungen.
-Implementierung: Die App wird direkt im Webbrowser ausgeführt, mit einem serverlosen Backend.
-Fazit
-Firebase Firestore ist wahrscheinlich die beste Wahl für dein Projekt. Es bietet eine nahtlose Nutzererfahrung, Echtzeit-Synchronisation und keine Notwendigkeit für Benutzer, irgendetwas zu installieren. Die App kann direkt im Browser gestartet werden, und Firebase kümmert sich um die gesamte Backend-Infrastruktur.
+**Firebase Firestore** ist wahrscheinlich **die beste Wahl für unser Projekt**. Es bietet eine nahtlose Nutzererfahrung, Echtzeit-Synchronisation und keine Notwendigkeit für Benutzer, irgendetwas zu installieren. Die App kann direkt im Browser gestartet werden, und Firebase kümmert sich um die gesamte Backend-Infrastruktur.
 
 
 
