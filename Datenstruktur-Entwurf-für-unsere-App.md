@@ -61,3 +61,6 @@ Gruppierung: Alle Karten zu einem bestimmten Thema (z.B. DSGVO) können in einem
 Einfache Erweiterung: Sie können leicht neue Fragen und Antworten hinzufügen, indem Sie einfach neue Maps zum Array "cards" hinzufügen.
 Fazit:
 Die Verwendung von Arrays und Maps innerhalb eines Dokuments ist eine flexible Möglichkeit, Ihre Daten zu strukturieren. Sie erlaubt es, komplexe Datensätze zu speichern und einfach zu erweitern, was besonders nützlich ist, wenn die Daten eng miteinander verbunden sind, wie in Ihrem Fall mit Fragen und Antworten zu einem bestimmten Thema.
+
+![image](https://github.com/user-attachments/assets/b695ab90-3a8f-4676-b366-a6c32decf2fc)
+
