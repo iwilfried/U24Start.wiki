@@ -1,5 +1,8 @@
 _Wenn der Benutzer nichts installieren soll und die App direkt im Browser oder auf dem Mobilgerät ohne zusätzliche Schritte nutzbar sein muss, gibt es einige Backend-Optionen, die besonders gut geeignet sind. Diese Lösungen bieten ein **vollständig serverloses Backend** und erfordern nur, dass der Benutzer die App aufruft, ohne dass er zusätzliche Software oder Apps installieren muss._
 
+**Serverless** ist eine attraktive Option für viele Anwendungsfälle, da es die Notwendigkeit, sich um die Infrastruktur zu kümmern, eliminiert und gleichzeitig eine flexible und kostengünstige Skalierung ermöglicht.
+
+
 **Beste Lösungen für eine serverlose, sofort nutzbare Flashcard-App:**
 
 ## Firebase Firestore (Spark Plan)
