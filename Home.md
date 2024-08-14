@@ -1,10 +1,14 @@
 # Begründung für die Wahl des Backends und der Technologie für die Lernkarten‐App
 
 ## Warum wir nicht den Schulserver nutzen.
-Die Nutzung eines Schulservers bringt eine Reihe von Herausforderungen mit sich, darunter komplizierte Zugriffsrechte, Abhängigkeit von IT-Administratoren, eingeschränkte Flexibilität und potenzielle Sicherheitsrisiken. Diese Faktoren können die Effizienz und Benutzerfreundlichkeit beeinträchtigen, insbesondere in einer Schulumgebung, in der einfache und schnelle Lösungen benötigt werden. In vielen Fällen kann eine Cloud-basierte Lösung daher eine attraktivere Option sein, da sie diese Probleme oft minimiert oder vollständig beseitigt.
+Die Nutzung eines Schulservers bringt eine Reihe von Herausforderungen mit sich, darunter komplizierte Zugriffsrechte, Abhängigkeit von IT-Administratoren, eingeschränkte Flexibilität und potenzielle Sicherheitsrisiken. Diese Faktoren können die Effizienz und Benutzerfreundlichkeit beeinträchtigen, insbesondere in einer Schulumgebung, in der einfache und schnelle Lösungen benötigt werden. 
+
+In vielen Fällen kann eine Cloud-basierte Lösung daher eine attraktivere Option sein, da sie diese Probleme oft minimiert oder vollständig beseitigt.
 
 ## Unser Vorschlag
-_Die Wahl einer Progressive Web App (PWA) mit **Firebase Firestore als Backend** ist die optimale Lösung für die Schule. Diese Technologie ermöglicht es, eine kosteneffiziente, leicht zugängliche und erweiterbare Lern-App zu erstellen. Die App kann ohne Installation direkt im Browser genutzt werden, bietet volle Funktionalität auch in der Basisversion und kann schrittweise erweitert werden. Die einfache Wartung, die Möglichkeit zur Datenanalyse und die geringen Entwicklungskosten machen diese Lösung perfekt für das begrenzte Budget und die Bedürfnisse der Schule._
+_Die Wahl einer **Progressive Web App (PWA)** mit **Firebase Firestore als Backend** ist die optimale Lösung für die Schule. Diese Technologie ermöglicht es, eine kosteneffiziente, leicht zugängliche und erweiterbare Lern-App zu erstellen. Die App kann ohne Installation direkt im Browser genutzt werden, bietet volle Funktionalität auch in der Basisversion und kann schrittweise erweitert werden. Die einfache Wartung, die Möglichkeit zur Datenanalyse und die geringen Entwicklungskosten machen diese Lösung perfekt für das begrenzte Budget und die Bedürfnisse der Schule.
+
+Durch die Nutzung von Service Workern und Caching kann eine PWA eine **voll funktionsfähige Offline-Erfahrung **bieten. Das macht PWAs besonders attraktiv für Anwendungen, bei denen der Offline-Zugriff eine wichtige Rolle spielt, wie z. B. bei einer Flashcard-App für Schüler, die auch ohne Internetverbindung lernen möchten._
 
 ### 1. Finanzielle Effizienz:
 Kostenloses Hosting und Datenbank: Wir haben uns für Firebase Firestore als Backend entschieden, da es im kostenlosen Spark-Plan genügend Ressourcen bietet, um die Anforderungen der App abzudecken. Damit entfallen Hosting-Kosten, und die Schule kann das Backend ohne finanzielle Belastungen nutzen.
