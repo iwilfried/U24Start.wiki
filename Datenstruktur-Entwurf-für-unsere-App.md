@@ -4,9 +4,10 @@ Für eine Flashcard-App mit 1000 Fragen und Antworten eignet sich am besten eine
 **Sammlungen und Dokumente:**
 
 **Sammlung:** Eine Sammlung ist eine Gruppe von Dokumenten. In Ihrer App könnte eine Sammlung z.B. "flashcards" heißen.
-**Dokument: **Jedes Dokument in einer Sammlung repräsentiert eine einzelne Frage-Antwort-Karte. Dokumente sind in Firestore schemalos, das heißt, jedes Dokument kann unterschiedliche Felder haben.
 
-Beispielstruktur:
+**Dokument:**Jedes Dokument in einer Sammlung repräsentiert eine einzelne Frage-Antwort-Karte. Dokumente sind in Firestore schemalos, das heißt, jedes Dokument kann unterschiedliche Felder haben.
+
+**Beispielstruktur:**
 
 Sammlung "flashcards":
 ### Dokument 1:
@@ -64,3 +65,33 @@ Die Verwendung von Arrays und Maps innerhalb eines Dokuments ist eine flexible M
 
 ![image](https://github.com/user-attachments/assets/b695ab90-3a8f-4676-b366-a6c32decf2fc)
 
+
+Um alle Fragen und Antworten in einem einzigen Dokument als Array von Objekten (Maps) in Firestore zu speichern, kannst du die folgende Struktur verwenden:
+
+Datenstruktur
+Collection: lernkarte
+Dokument: karteID (z.B. karte_1)
+Feld: fragen (Array) – Ein Array von Objekten, wobei jedes Objekt eine Frage und die dazugehörige Antwort enthält.
+Beispiel
+json
+Kopieren
+{
+  "lernkarte": {
+    "karte_1": {
+      "fragen": [
+        {
+          "frage": "Was ist die Hauptstadt von Deutschland?",
+          "antwort": "Berlin"
+        },
+        {
+          "frage": "Was ist 2 + 2?",
+          "antwort": "4"
+        }
+      ]
+    }
+  }
+}
+Hinweise
+Jedes Element im Array fragen ist ein Objekt, das eine Frage und die entsprechende Antwort enthält.
+Du kannst beliebig viele Fragen und Antworten in diesem Array hinzufügen.
+Diese Struktur ist einfach und ermöglicht es, alle Lernkarten in einem einzigen Dokument zu verwalten.
