@@ -43,30 +43,7 @@ Map:
 Eine Map (ähnlich einem JSON-Objekt) ist eine Sammlung von Schlüssel-Wert-Paaren, in der die Schlüssel als String und die Werte als beliebige Daten (wie String, Zahl, Array oder sogar eine weitere Map) gespeichert werden können.
 
 
-Document: flashcards
-|
-|-- Field: title (String)
-|      "Allgemeine Datenschutz Regeln (ADSR)"
-|
-|-- Field: lesson (String)
-|      "Q & A"
-|
-|-- Field: questionsAndAnswers (Array)
-|    |
-|    |-- 0 (Map)
-|    |    |-- Frage (String)
-|    |    |     "Was ist die DSGVO?"
-|    |    |-- Antwort (String)
-|    |          "Verordnung der Europäischen Union, die den Umgang mit personenbezogenen Daten standardisiert."
-|    |
-|    |-- 1 (Map)
-|    |    |-- Frage (String)
-|    |    |     "Wer ist in erster Linie von der DSGVO betroffen?"
-|    |    |-- Antwort (String)
-|    |          "EU-Bürger und alle Stellen, die ihre Daten verarbeiten."
-|
-|-- Field: category (String)
-|      "DSGVO / GDPR"
+![image](https://github.com/user-attachments/assets/d780badd-9de1-4ac7-aa43-9daea8ea6a9e)
 
 
 Erklärung:
