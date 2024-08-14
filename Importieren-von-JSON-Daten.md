@@ -1,3 +1,4 @@
+```
 const admin = require('firebase-admin');
 const fs = require('fs');
 
@@ -13,13 +14,6 @@ const db = admin.firestore();
 // JSON-Datei lesen
 const jsonData = JSON.parse(fs.readFileSync('data.json', 'utf8'));
 
-
-
-
-
-
-
-```
 // Daten in Firestore importieren
 async function importData() {
   try {
