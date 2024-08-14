@@ -98,6 +98,7 @@ Datenstruktur
 Collection: lernkarte
 Dokument: karteID (z.B. karte_1)
 Feld: fragen (Array) – Ein Array von Objekten, wobei jedes Objekt eine Frage und die dazugehörige Antwort enthält.
+
 Beispiel
 ```
 {
