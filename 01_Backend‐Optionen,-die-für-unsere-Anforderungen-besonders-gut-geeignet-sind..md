@@ -3,7 +3,6 @@ _Wenn der Benutzer nichts installieren soll und die App direkt im Browser oder a
 **Serverless** ist eine attraktive Option für viele Anwendungsfälle, da es die Notwendigkeit, sich um die Infrastruktur zu kümmern, eliminiert und gleichzeitig eine flexible und kostengünstige Skalierung ermöglicht.
 
 <br/>
-<br/>
 
 ### Beste Lösungen für eine serverlose, sofort nutzbare Flashcard-App:
 
@@ -16,7 +15,8 @@ Echtzeit-Synchronisation: Änderungen werden sofort auf allen verbundenen Gerät
 **Kostenlos:** Der Spark-Plan bietet ein großzügiges kostenloses Kontingent, das für kleinere Apps ausreichend ist.
 Implementierung: Die App greift über eine Webanwendung direkt auf Firestore zu.
 
-**Firebase Firestore** ist wahrscheinlich **die beste Wahl für unser Projekt**. Es bietet eine nahtlose Nutzererfahrung, Echtzeit-Synchronisation und keine Notwendigkeit für Benutzer, irgendetwas zu installieren. Die App kann direkt im Browser gestartet werden, und Firebase kümmert sich um die gesamte Backend-Infrastruktur.
+### Firebase Firestore 
+ist wahrscheinlich **die beste Wahl für unser Projekt**. Es bietet eine nahtlose Nutzererfahrung, Echtzeit-Synchronisation und keine Notwendigkeit für Benutzer, irgendetwas zu installieren. Die App kann direkt im Browser gestartet werden, und Firebase kümmert sich um die gesamte Backend-Infrastruktur.
 <br/>
 <br/><br/>
 <br/>
