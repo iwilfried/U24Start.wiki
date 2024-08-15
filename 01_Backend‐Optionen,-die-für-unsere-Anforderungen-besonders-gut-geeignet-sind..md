@@ -4,6 +4,7 @@ _Wenn der Benutzer nichts installieren soll und die App direkt im Browser oder a
 
 <br/>
 <br/>
+
 ### Beste Lösungen für eine serverlose, sofort nutzbare Flashcard-App:
 
 ## Firebase Firestore (Spark Plan)
