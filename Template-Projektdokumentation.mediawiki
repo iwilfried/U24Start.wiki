@@ -1,7 +1,13 @@
 ![MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.pdf](https://github.com/user-attachments/files/16639193/MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.4.pdf)
 
-Einleitung zur Lernkarten-App
-Projektumfeld
+<iframe src="link-zum-pdf.pdf" width="600" height="500"></iframe>
+
+
+
+# Einleitung zur Lernkarten-App  
+
+## Projektumfeld  
+
 Die Entwicklung einer Lernkarten-App für Schulen erfolgt in einem dynamischen Bildungsumfeld, das zunehmend auf digitale Lösungen setzt. Traditionelle Methoden stoßen oft an ihre Grenzen, insbesondere wenn es um Flexibilität und Benutzerfreundlichkeit geht. Die Wahl der richtigen Technologie ist entscheidend, um den Bedürfnissen von Schülern und Lehrern gerecht zu werden und gleichzeitig die Herausforderungen der Schuladministration zu berücksichtigen.
 
 Projektziel
