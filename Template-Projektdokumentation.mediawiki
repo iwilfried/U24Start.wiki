@@ -1,11 +1,12 @@
 ![MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.pdf](https://github.com/user-attachments/files/16639193/MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.4.pdf)
 
-# 1 Einleitung  
+# Einleitung  
 
-## 1.1 Projektumfeld  
+## Projektumfeld  
 
 Kurze Vorstellung des Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)  Wer ist Auftraggeber/Kunde des Projekts? 
-## 1.2 Projektziel 
+
+## Projektziel 
 Worum geht es eigentlich?  Was soll erreicht werden? 
 
 
