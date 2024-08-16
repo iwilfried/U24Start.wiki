@@ -1,6 +1,6 @@
 [MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.pdf](https://github.com/user-attachments/files/16639193/MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.4.pdf)
 
-<iframe src="https://drive.google.com/file/d/1g_Oeu0_JXIoCqIsPU_-F79lO7TA4U2dD/view?usp=drive_link" width="600" height="500"></iframe>
+
 
 
 
