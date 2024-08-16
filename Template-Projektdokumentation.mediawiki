@@ -1,0 +1,10 @@
+[Projektdokumentation_U24.odt](https://github.com/user-attachments/files/16638481/Projektdokumentation_U24.odt)
+
+1 Einleitung 
+1.1 Projektumfeld  Kurze Vorstellung des Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl usw.)  Wer ist Auftraggeber/Kunde des Projekts? 
+1.2 Projektziel  Worum geht es eigentlich?  Was soll erreicht werden? 
+
+
+1.3 Projektbegründung  Warum ist das Projekt sinnvoll (z.B. Kosten- oder Zeitersparnis, weniger Fehler)?  Was ist die Motivation hinter dem Projekt? 
+1.4 Projektschnittstellen  Mit welchen anderen Systemen interagiert die Anwendung (technische Schnittstellen)?  Wer genehmigt das Projekt bzw. stellt Mittel zur Verfügung?  Wer sind die Benutzer der Anwendung?  Wem muss das Ergebnis präsentiert werden? 
+1.5 Projektabgrenzung  Was ist explizit nicht Teil des Projekts (insb. bei Teilprojekten)? 
