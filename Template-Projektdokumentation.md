@@ -2,6 +2,7 @@
 
 <iframe src="https://drive.google.com/file/d/1g_Oeu0_JXIoCqIsPU_-F79lO7TA4U2dD/view?usp=sharing" width="600" height="500"></iframe>
 
+<embed src="https://drive.google.com/file/d/1g_Oeu0_JXIoCqIsPU_-F79lO7TA4U2dD/view?usp=sharing" width="600" height="500" />
 
 
 # Einleitung zur Lernkarten-App  
