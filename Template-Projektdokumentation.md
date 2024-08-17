@@ -28,3 +28,37 @@ Die App wird Schnittstellen zu verschiedenen Systemen und Nutzern haben, darunte
 
 ## Projektabgrenzung
 Dieses Projekt konzentriert sich ausschließlich auf die Entwicklung der Lernkarten-App und deren Funktionalitäten. Externe Systeme wie bestehende Schulserver oder andere Lernplattformen werden nicht in die Entwicklung einbezogen. Zudem wird der Fokus auf die PWA-Technologie gelegt, um eine Offline-Nutzung zu ermöglichen, während andere Technologien oder Plattformen nicht berücksichtigt werden.
+
+
+
+OECD (2020). The Future of Education and Skills 2030. Link zur Quelle
+UNESCO (2021). Education for Sustainable Development. Link zur Quelle
+Technologieauswahl:
+
+Google Developers. Progressive Web Apps. Link zur Quelle
+Mozilla Developer Network. What are Progressive Web Apps? Link zur Quelle
+Finanzielle Effizienz:
+
+Gartner (2021). The Future of Cloud Computing. Link zur Quelle
+Forrester Research (2020). The Total Economic Impact of Google Cloud. Link zur Quelle
+Benutzerakzeptanz:
+
+Nielsen Norman Group. Mobile Usability. Link zur Quelle
+Pew Research Center (2019). The Future of Well-Being in a Tech-Saturated World. Link zur Quelle
+Erweiterbarkeit:
+
+Medium. Building Scalable Web Applications. Link zur Quelle
+Smashing Magazine. Scalable Web Applications: A Guide. Link zur Quelle
+Interaktive Funktionen:
+
+Hattie, J. (2009). Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement. Link zur Quelle
+Mayer, R. E. (2009). Multimedia Learning. Link zur Quelle
+Analyse-Tools:
+
+Data Quality Campaign. Using Data to Support Student Learning. Link zur Quelle
+Education Week. Data-Driven Decision Making in Schools. Link zur Quelle
+Fazit:
+
+World Bank (2018). World Development Report 2018: Learning to Realize Education’s Promise. Link zur Quelle
+UNESCO (2020). Global Education Monitoring Report. Link zur Quelle
+Diese Quellen bieten wertvolle Informationen zur Unterstützung deiner Argumente.
