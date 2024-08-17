@@ -1,8 +1,4 @@
-
-[Template](https://github.com/iwilfried/U24Start/blob/main/MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.docx)
-
-
-[MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.docx](https://github.com/user-attachments/files/16644835/MicrosoftWord_Vorlage_Projektdokumentation_ITBerufe.docx)
+[Template](https://drive.google.com/file/d/1g_Oeu0_JXIoCqIsPU_-F79lO7TA4U2dD/view?usp=drive_link)
 
 
 # Einleitung zur Lernkarten-App  
