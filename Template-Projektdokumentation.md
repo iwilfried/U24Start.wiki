@@ -35,8 +35,8 @@ OECD (2020). The Future of Education and Skills 2030. Link zur Quelle
 UNESCO (2021). Education for Sustainable Development. Link zur Quelle
 Technologieauswahl:
 
-Google Developers. Progressive Web Apps. Link zur Quelle
-Mozilla Developer Network. What are Progressive Web Apps? Link zur Quelle
+Google Developers. Progressive Web Apps. Link zur Quelle: https://web.dev/explore/progressive-web-apps?hl=de
+Mozilla Developer Network. What are Progressive Web Apps? Link zur Quelle: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps
 Finanzielle Effizienz:
 
 Gartner (2021). The Future of Cloud Computing. Link zur Quelle
